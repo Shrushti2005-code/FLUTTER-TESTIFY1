@@ -1,0 +1,29 @@
+name: flutter_new_project_try_1
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  camera: ^0.11.0
+  google_fonts: ^6.1.0
+  google_mlkit_face_detection: ^0.13.2
+  google_mlkit_face_mesh_detection: ^0.4.2
+  cloud_firestore: ^4.14.0
+  google_mlkit_commons: ^0.11.1
+  firebase_core: ^2.24.2
+  firebase_auth: ^4.17.0
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
